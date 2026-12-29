@@ -1,0 +1,1 @@
+This lab introduces PyTorch for scientific computing, covering tensor creation and slicing, broadcasting, spatial grids and automatic differentiation through everyday examples. Students complete seven guided exercises, ending with a gradient-based training loop that estimates the cooling rate of a cup of coffee from noisy temperature readings.
